@@ -145,4 +145,4 @@ Details and the report's own recommendations: [docs/LIMITATIONS.md](docs/LIMITAT
 ## Academic context
 
 Project report: *MODBUS RTU Slave Implementation on STM32 ARM NUCLEO using BMP180
-Sensor*, Nxumalo AP ([REDACTED]), Durban University of Technology, June 2026.
+Sensor*, Nxumalo AP, Durban University of Technology, June 2026.
